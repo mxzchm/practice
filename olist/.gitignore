@@ -1,21 +1,5 @@
-# Данные
-data/
-
-# Python
-__pycache__/
-*.py[cod]
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Виртуальное окружение
 .venv/
-venv/
-
-# Настройки редакторов
-.vscode/
 .idea/
-
-# Системные файлы
-.DS_Store
-Thumbs.db
+data/
+.ipynb_checkpoints/
+__pycache__/
