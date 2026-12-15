@@ -10,6 +10,7 @@
 | № | Тема | Ноутбук | Разбор |
 |---|------|---------|--------|
 | 1 | Знакомство с таблицей `orders`; статус заказа и дата доставки | [01_orders_status_delivery.ipynb](notebooks/01_orders_status_delivery.ipynb) | [01_orders_status_delivery.md](docs/01_orders_status_delivery.md) |
+| 2 | Опоздание доставки и отзывы клиентов (оценки, слова, триграммы) | [02_delivery_delay_reviews.ipynb](notebooks/02_delivery_delay_reviews.ipynb) | [02_delivery_delay_reviews.md](docs/02_delivery_delay_reviews.md) |
 
 ## Датасет
 
@@ -36,7 +37,7 @@ jupyter notebook
 В ноутбуках путь к данным прописан локально, перед запуском замените его на свой:
 
 ```python
-orders = pd.read_csv(r"D:\GitHub\olist\data\olist_dataset\olist_orders_dataset.csv")
+DATA_PATH = r"D:\GitHub\practice\olist\data\olist_dataset"
 ```
 
 ## Структура
@@ -51,6 +52,6 @@ olist/
 
 ## Как добавить новое занятие
 
-1. Положить ноутбук в `notebooks/` с номером в названии (`02_...ipynb`).
-2. Написать разбор в `docs/` с тем же названием (`02_....md`).
+1. Положить ноутбук в `notebooks/` с номером в названии (`03_...ipynb`).
+2. Написать разбор в `docs/` с тем же названием (`03_....md`).
 3. Добавить строку в таблицу «Занятия» выше.
